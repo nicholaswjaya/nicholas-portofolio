@@ -8,6 +8,8 @@
     #pic-mobile {
     display: flex;
     margin-top: 2rem;
+    margin-left: auto;
+    margin-right: auto;
     width: 100%;
     max-width: 300px;
     overflow: hidden;
@@ -121,6 +123,15 @@
     .card-body {
         padding: 1.2rem;
     }
+
+    .portfolio-burger {
+        display: inline-flex;
+    }
+
+    .gallery-grid {
+        display: grid;
+    }
+
 
     .card h3 {
         font-size: 1.1rem;
@@ -263,5 +274,113 @@
 
     .page-pill {
         width: 100%;
+    }
+
+    /* ============================================================
+       ADDITIONAL MOBILE BREAKPOINTS
+       These rules are mobile-first adjustments that preserve desktop
+       layout while improving readability and spacing on small screens.
+       ============================================================ */
+
+    @media (max-width: 900px) {
+        .container {
+            padding: 0 6%;
+        }
+
+        .section-padding {
+            padding: 3rem 6%;
+        }
+
+        /* Navbar: span full width and reduce spacing without changing
+           the desktop visual when on larger viewports */
+        .navbar {
+            left: 0;
+            transform: none;
+            width: 100%;
+            max-width: none;
+            top: 8px;
+            border-radius: 12px;
+            padding: 0 3%;
+        }
+
+        .nav-inner {
+            padding: 8px 12px;
+            justify-content: space-between;
+        }
+
+        .nav-links {
+            gap: 0.6rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            width: auto;
+        }
+
+        /* Hero: collapse large side image and prioritize content */
+        .hero {
+            padding: 60px 5% 40px;
+            min-height: auto;
+        }
+
+        .hero-images {
+            display: none;
+        }
+
+        .hero-content {
+            margin-top: 0;
+            max-width: 680px;
+        }
+
+        .social-icons {
+            position: static;
+            margin-top: 1rem;
+            justify-content: center;
+        }
+
+        /* Make portfolios stack vertically on narrow viewports */
+        .portfolio-cards {
+            flex-direction: column;
+            gap: 1.4rem;
+        }
+
+        .about-container {
+            flex-direction: column;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .nav-links a {
+            font-size: 0.9rem;
+            padding: 6px 4px;
+        }
+
+        .brand img {
+            height: 20px;
+        }
+
+        .hero-title #hello {
+            font-size: clamp(1.6rem, 12vw, 4rem);
+        }
+
+        .hero-title #name {
+            font-size: clamp(1.6rem, 10vw, 3rem);
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: auto;
+        }
+
+        .card-image {
+            height: 160px;
+        }
+
+        .card-body {
+            padding: 1rem;
+        }
+
+        .cta-button {
+            padding: 10px 18px;
+            font-size: 0.95rem;
+        }
     }
 

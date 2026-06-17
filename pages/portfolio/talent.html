@@ -16,7 +16,9 @@
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="../../css/navbar.css">
     <link rel="stylesheet" href="../../css/animations.css">
+    <link rel="stylesheet" href="../../css/cards.css">
     <link rel="stylesheet" href="../../css/pages.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
 </head>
 
 <body>
@@ -34,7 +36,11 @@
                 <a href="../../index.html#achievements">Achievements</a>
                 <a href="../../index.html#portfolio">Portfolio</a>
             </div>
-            <div class="nav-actions"></div>
+            <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
     <!-- ================================================== -->
@@ -52,103 +58,57 @@
     <!-- ================================================== -->
 
 
-    <!-- ===================== STORY SECTION =========== -->
+    <!-- ===================== PHOTO COLLECTION =========== -->
     <main class="story">
 
-        <!-- Work 01 -->
-        <article class="chapter" data-scroll>
-            <div class="chapter-text">
-                <span class="chapter-number">Work 01</span>
-                <h2 class="chapter-title">Competition <em>Appearances</em></h2>
-                <span class="chapter-tag">2023-2025 · Talent Competitions</span>
-                <p class="chapter-body">
-                    Participated in multiple regional talent competitions, developing stage presence and confidence. 
-                    Each competition brought valuable experience in performance, audience interaction, and handling pressure. 
-                    These appearances helped me understand the importance of preparation, attitude, and consistency 
-                    in competitive environments.
-                </p>
-            </div>
-            <div class="chapter-visual">
-                <div class="visual-frame">
-                    <div class="visual-placeholder">
-                        <span class="ph-icon">🏆</span>
-                        Competition Performance
+        <section class="photo-collection" data-scroll>
+            <div class="gallery-grid">
+                <div class="gallery-item card">
+                    <div class="card-image gallery-image">
+                        <img src="../../images/portrait_1.jpeg" alt="Portrait 1">
                     </div>
                 </div>
-                <span class="year-badge">2023-25</span>
-            </div>
-        </article>
 
-        <div class="timeline-divider">
-            <span></span><i>— more opportunities —</i><span></span>
-        </div>
-
-        <!-- Work 02 -->
-        <article class="chapter flip" data-scroll>
-            <div class="chapter-text">
-                <span class="chapter-number">Work 02</span>
-                <h2 class="chapter-title">Photo & <em>Content</em></h2>
-                <span class="chapter-tag">2024-2025 · Visual Presentation</span>
-                <p class="chapter-body">
-                    Professional photography sessions and content creation for talent representation. 
-                    Working with photographers and content creators taught me the importance of 
-                    presentation, styling, and how to communicate effectively through visual media. 
-                    These sessions helped develop awareness of posture, angles, and overall image presentation.
-                </p>
-            </div>
-            <div class="chapter-visual">
-                <div class="visual-frame">
-                    <div class="visual-placeholder">
-                        <span class="ph-icon">📸</span>
-                        Photo Session
+                <div class="gallery-item card">
+                    <div class="card-image gallery-image">
+                        <img src="../../images/portrait_2.jpeg" alt="Portrait 2">
                     </div>
                 </div>
-                <span class="year-badge">2024-25</span>
-            </div>
-        </article>
 
-        <div class="timeline-divider">
-            <span></span><i>— continued growth —</i><span></span>
-        </div>
-
-        <!-- Work 03 -->
-        <article class="chapter" data-scroll>
-            <div class="chapter-text">
-                <span class="chapter-number">Work 03</span>
-                <h2 class="chapter-title">Brand & <em>Ambassador</em></h2>
-                <span class="chapter-tag">2025 · Representative Role</span>
-                <p class="chapter-body">
-                    Official ambassador and representative roles representing regional brands and tourism organizations. 
-                    These positions required not just appearance but genuine commitment to representing values and 
-                    engaging authentically with communities. This work emphasized the responsibility that comes with 
-                    being a public figure and the impact of consistent, professional representation.
-                </p>
-            </div>
-            <div class="chapter-visual">
-                <div class="visual-frame">
-                    <div class="visual-placeholder">
-                        <span class="ph-icon">⭐</span>
-                        Ambassador Role
+                <div class="gallery-item card">
+                    <div class="card-image gallery-image">
+                        <img src="../../images/portrait_3.jpeg" alt="Portrait 3">
                     </div>
                 </div>
-                <span class="year-badge">2025</span>
+
+                <div class="gallery-item card">
+                    <div class="card-image gallery-image">
+                        <img src="../../images/portrait_4.jpeg" alt="Portrait 4">
+                    </div>
+                </div>
+
+                <div class="gallery-item card">
+                    <div class="card-image gallery-image">
+                        <img src="../../images/portrait_5.jpeg" alt="Portrait 5">
+                    </div>
+                </div>
+
+                <div class="gallery-item card">
+                    <div class="card-image gallery-image">
+                        <img src="../../images/portrait_6.jpeg" alt="Portrait 6">
+                    </div>
+                </div>
             </div>
-        </article>
+        </section>
+
+        
 
     </main>
     <!-- ================================================== -->
 
 
     <!-- =================== CLOSING ====================== -->
-    <section class="story-closing">
-        <div class="closing-card" data-scroll>
-            <p class="closing-quote">
-                "Talent and modeling taught me that presentation is important, 
-                but authenticity and purpose are what truly make an impact."
-            </p>
-            <span class="closing-attr">— Nicholas Wijaya</span>
-        </div>
-    </section>
+
     <!-- ================================================== -->
 
 
@@ -167,6 +127,6 @@
 
         scrollEls.forEach(el => observer.observe(el));
     </script>
-
+    <script src="../../js/navbar.js"></script>
 </body>
 </html>
