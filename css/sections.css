@@ -338,6 +338,10 @@
     transform: rotate(-2deg) translateX(-6px);
 }
 
+.achievements-gallery .photo.formal img {
+    object-position: center 35%;
+}
+
 .achievements-gallery .photo.event {
     transform: rotate(3deg) translateX(6px);
 }

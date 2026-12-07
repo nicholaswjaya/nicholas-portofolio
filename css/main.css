@@ -1,0 +1,15 @@
+/* ============================================================
+   GOOGLE FONTS
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Gafata&family=Inconsolata:wght@200..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap');
+
+/* ============================================================
+   STYLESHEET IMPORTS
+   ============================================================ */
+@import url('./style.css');
+@import url('./navbar.css');
+@import url('./animations.css');
+@import url('./sections.css');
+@import url('./cards.css');
+@import url('./pages.css');
+@import url('./responsive.css');

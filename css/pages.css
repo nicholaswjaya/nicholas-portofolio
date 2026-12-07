@@ -286,7 +286,7 @@
     margin: 0 auto;
     padding: 5rem 0;
 }
-.work-intro{
+.section-coursework .work-intro{
     text-align: center;
     margin-top:3rem;
 }
@@ -367,6 +367,22 @@
     grid-template-columns: repeat(3, 1fr);
     gap:1rem;
     
+}
+.project-section.academic-article .container-opening {
+    grid-template-columns: 1fr;
+    max-width: 900px;
+    margin: 3rem auto 0;
+}
+.project-section.academic-article .container_cover {
+    max-width: 780px;
+    margin: 0 auto;
+}
+.project-section.academic-article .outputs-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
 }
 .output-card {
     background: #fff;
