@@ -64,6 +64,10 @@
     object-position: left 35%;
 }
 
+.card-image[id="it_projects_cover"] img {
+    object-position: center center;
+}
+
 .img-placeholder {
     color: var(--secondary-text);
     font-family: var(--font-body);
